@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\tls\crypto\pkcs1.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'\x01', b'\xff', '%%0%dx', 'md5', 'md5-sha1', 'oaep', 'pkcs', 'pss', 'sha1', 'sha224', 'sha256', 'sha384', 'sha512']

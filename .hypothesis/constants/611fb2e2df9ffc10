@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\arch\windows\native.py
+# hypothesis_version: 6.150.0
+
+[128, 138, 255, '!H', '::', 'Socket not created', 'cls', 'ins', 'ipv6', 'promisc']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\as_resolvers.py
+# hypothesis_version: 6.150.0
+
+[b'\n', b'\r\n', b'\r\nend\r\n', b'%', b'begin\r\n', b'descr:', b'origin:', b'source', 8192, '%s\n', '-k', '-k -M', '-k -M -1', 'AS%s', 'NA', 'riswhois.ripe.net', 'utf8', 'whois.cymru.com', 'whois.ra.net', '|']

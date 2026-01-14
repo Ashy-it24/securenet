@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\arch\__init__.py
+# hypothesis_version: 6.150.0
+
+[b'\x00\x00\x00\x00', '%02x:', '00:00:00:00:00:00', 'NetworkInterface', 'SIOCGIFHWADDR', 'get_if_addr', 'get_if_addr6', 'get_if_hwaddr', 'get_if_list', 'get_if_raw_addr', 'get_if_raw_addr6', 'get_working_if', 'in6_getifaddr', 'load_extcap', 'read_nameservers', 'read_routes', 'read_routes6', 'tuntap']

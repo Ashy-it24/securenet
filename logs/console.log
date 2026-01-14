@@ -1,0 +1,98 @@
+2026-01-12 21:59:38,696 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 21:59:38,696 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 21:59:38,697 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 21:59:38,697 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 21:59:38,698 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 21:59:38,699 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 21:59:38,699 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:04:58,644 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:04:58,645 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:04:58,645 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:04:58,646 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:04:58,647 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:04:58,647 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:04:58,647 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:05:32,253 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:05:32,254 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:05:32,255 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:05:32,256 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:05:32,258 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:05:32,259 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:05:32,260 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:05:32,262 - lan_security_system.core.system_manager - INFO - Shutting down LAN Security System...
+2026-01-12 22:05:32,263 - lan_security_system.core.system_orchestrator - INFO - Initiating system shutdown...
+2026-01-12 22:05:32,263 - lan_security_system.core.system_orchestrator - INFO - Stopped network monitoring
+2026-01-12 22:05:33,259 - lan_security_system.core.system_orchestrator - INFO - Stopped health monitoring
+2026-01-12 22:05:35,262 - lan_security_system.core.system_orchestrator - INFO - System shutdown completed
+2026-01-12 22:05:35,264 - lan_security_system.core.system_manager - INFO - System shutdown completed successfully
+2026-01-12 22:06:07,242 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:06:07,242 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:06:07,242 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:06:07,243 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:06:07,243 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:06:07,244 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:06:07,244 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:06:07,244 - lan_security_system.core.system_manager - INFO - Starting LAN Security System in daemon mode
+2026-01-12 22:06:07,244 - lan_security_system.core.system_manager - INFO - Starting network monitoring on interface: eth0
+2026-01-12 22:06:07,245 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:06:07,245 - lan_security_system.core.system_manager - ERROR - Failed to start network monitoring
+2026-01-12 22:06:07,246 - lan_security_system.core.system_manager - ERROR - Failed to start monitoring in daemon mode
+2026-01-12 22:06:07,246 - lan_security_system.core.system_manager - INFO - Shutting down LAN Security System...
+2026-01-12 22:06:07,246 - lan_security_system.core.system_orchestrator - INFO - Initiating system shutdown...
+2026-01-12 22:06:07,246 - lan_security_system.core.system_orchestrator - INFO - Stopped network monitoring
+2026-01-12 22:06:08,244 - lan_security_system.core.system_orchestrator - INFO - Stopped health monitoring
+2026-01-12 22:06:10,246 - lan_security_system.core.system_orchestrator - INFO - System shutdown completed
+2026-01-12 22:06:10,247 - lan_security_system.core.system_manager - INFO - System shutdown completed successfully
+2026-01-12 22:08:58,216 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:08:58,216 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:08:58,216 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:08:58,216 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:08:58,217 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:08:58,217 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:08:58,218 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:09:19,673 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:09:19,673 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:09:19,674 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:09:19,674 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:09:19,674 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:09:19,675 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:09:19,675 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:09:34,714 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:34,716 - lan_security_system.core.system_manager - INFO - Shutting down LAN Security System...
+2026-01-12 22:09:34,717 - lan_security_system.core.system_orchestrator - INFO - Initiating system shutdown...
+2026-01-12 22:09:34,718 - lan_security_system.core.system_orchestrator - INFO - Stopped network monitoring
+2026-01-12 22:09:35,392 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:35,681 - lan_security_system.core.system_orchestrator - INFO - Stopped health monitoring
+2026-01-12 22:09:35,765 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:36,350 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:36,952 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:36,984 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,010 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,041 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,071 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,103 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,136 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,162 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,192 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,221 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,254 - lan_security_system.core.system_manager - INFO - Received signal 2, initiating shutdown...
+2026-01-12 22:09:37,682 - lan_security_system.core.system_orchestrator - INFO - System shutdown completed
+2026-01-12 22:09:37,684 - lan_security_system.core.system_manager - INFO - System shutdown completed successfully
+2026-01-12 22:09:38,768 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:09:38,768 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:09:38,768 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:09:38,768 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:09:38,769 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:09:38,769 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:09:38,769 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:09:38,770 - lan_security_system.core.system_manager - INFO - Starting LAN Security System in daemon mode
+2026-01-12 22:09:38,770 - lan_security_system.core.system_manager - INFO - Starting network monitoring on interface: eth0
+2026-01-12 22:09:38,770 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:09:38,771 - lan_security_system.core.system_manager - ERROR - Failed to start network monitoring
+2026-01-12 22:09:38,771 - lan_security_system.core.system_manager - ERROR - Failed to start monitoring in daemon mode
+2026-01-12 22:09:38,772 - lan_security_system.core.system_manager - INFO - Shutting down LAN Security System...
+2026-01-12 22:09:38,774 - lan_security_system.core.system_orchestrator - INFO - Initiating system shutdown...
+2026-01-12 22:09:38,774 - lan_security_system.core.system_orchestrator - INFO - Stopped network monitoring
+2026-01-12 22:09:39,770 - lan_security_system.core.system_orchestrator - INFO - Stopped health monitoring
+2026-01-12 22:09:41,771 - lan_security_system.core.system_orchestrator - INFO - System shutdown completed
+2026-01-12 22:09:41,772 - lan_security_system.core.system_manager - INFO - System shutdown completed successfully

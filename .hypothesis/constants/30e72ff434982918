@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\snmp.py
+# hypothesis_version: 6.150.0
+
+[128, 129, 130, 160, 161, 162, 163, 164, 165, 166, 167, '%-40s: %r', '0.0.0.0', '1', '1.3', 'No answers', 'PDU', 'SNMP', 'agent_addr', 'auth_failure', 'authorization_error', 'bad_value', 'cold_start', 'commit_failed', 'community', 'egp_neigh_loss', 'endOfMibView', 'enterprise', 'enterprise_specific', 'error', 'error_index', 'generic_error', 'generic_trap', 'id', 'inconsistent_name', 'inconsistent_value', 'link_down', 'link_up', 'max_repetitions', 'noSuchInstance', 'noSuchObject', 'no_access', 'no_creation', 'no_error', 'no_such_name', 'non_repeaters', 'not_writable', 'oid', 'public', 'read_only', 'resource_unavailable', 'specific_trap', 'time_stamp', 'too_big', 'undo_failed', 'v1', 'v2', 'v2c', 'v3', 'value', 'varbindlist', 'version', 'warm_start', 'wrong_encoding', 'wrong_length', 'wrong_type', 'wrong_value']

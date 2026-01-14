@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\simulation\attack_simulator.py
+# hypothesis_version: 6.150.0
+
+[0.01, 0.1, 1.0, 100, 255, 300, 1000, 65535, '0.0.0.0', '00:00:00:00:00:00', '192.168.1.1', '192.168.1.100', '192.168.1.255', '8.8.8.8', 'A', 'attack_type', 'attacker_mac', 'burst_mode', 'burst_size', 'dns_server_ip', 'docker', 'eth0', 'fake_ip', 'ff:ff:ff:ff:ff:ff', 'gateway_ip', 'interface', 'interval', 'lo', 'packet_count', 'response_count', 'target_domain', 'target_ip', 'timestamp', 'ttl', 'unique_macs', 'veth']

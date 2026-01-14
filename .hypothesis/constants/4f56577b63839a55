@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\rip.py
+# hypothesis_version: 6.150.0
+
+[b'\x00\x01', b'\xff\xff', 520, 65535, '0.0.0.0', 'AF', 'Auth', 'IP', 'RIP authentication', 'RIP entry', 'RIP header', 'RouteTag', 'Unreach', 'addr', 'authdata', 'authdatalen', 'authtype', 'cmd', 'digestoffset', 'keyid', 'mask', 'md5', 'md5authdata', 'metric', 'nextHop', 'null', 'password', 'req', 'resp', 'seqnum', 'simple', 'sun', 'traceOff', 'traceOn', 'trigAck', 'trigReq', 'trigResp', 'updateAck', 'updateReq', 'updateResp', 'version', 'zeropad']

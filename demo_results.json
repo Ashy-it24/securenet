@@ -1,0 +1,59 @@
+{
+  "start_time": "2026-01-13T23:29:57.058428",
+  "phases": [
+    {
+      "name": "Initialization",
+      "status": "PASSED",
+      "timestamp": "2026-01-13T23:29:57.059990"
+    },
+    {
+      "name": "Component Initialization",
+      "status": "PASSED",
+      "components": [
+        "Detection",
+        "Mitigation",
+        "Recovery",
+        "Simulator",
+        "Alerting"
+      ],
+      "timestamp": "2026-01-13T23:29:57.060471"
+    },
+    {
+      "name": "Attack Simulation",
+      "status": "PASSED",
+      "attacks_simulated": 3,
+      "attacks_detected": 3,
+      "timestamp": "2026-01-13T23:29:57.975511"
+    },
+    {
+      "name": "Mitigation Response",
+      "status": "PASSED",
+      "mitigations_executed": 3,
+      "timestamp": "2026-01-13T23:29:59.495307"
+    },
+    {
+      "name": "Network Recovery",
+      "status": "PASSED",
+      "recoveries_completed": 3,
+      "timestamp": "2026-01-13T23:30:01.010299"
+    },
+    {
+      "name": "Results Analysis",
+      "status": "PASSED",
+      "events": 1637,
+      "mitigations": 1634,
+      "recoveries": 1634,
+      "timestamp": "2026-01-13T23:30:01.022080"
+    },
+    {
+      "name": "Sample Logs",
+      "status": "PASSED",
+      "timestamp": "2026-01-13T23:30:01.022540"
+    }
+  ],
+  "attacks_detected": 3,
+  "mitigations_executed": 3,
+  "recoveries_completed": 3,
+  "total_time": 3.9641191959381104,
+  "end_time": "2026-01-13T23:30:01.022602"
+}

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\asn1\asn1.py
+# hypothesis_version: 6.150.0
+
+[b'...', b'<invalid val>', 0.05, 0.08, 1000, ' %z', ' <%s[%s]>', ' UTC', '# %s:', '%H%M', '%Y', '%Y%m%d%H', '%Y%m%d%H%M', '%Y%m%d%H%M%S', '%Y-%m-%d %H:%M:%S', '%m%d%H%M%S', '%m%d%H%M%S.%f', '%s %s', '%s [invalid %s]', '%s(%s)', '%y', '%z', '+', '-', '.', '.%f', '...', '0', '1', '<%s[%r]>', '<%s[%r]{{%r}}>', 'ASN1_Object[Any]', 'Error registering %r', 'L', 'Type[ASN1_Class]', 'UNIVERSAL', 'UTC', 'Z', '_', '_K', '__rdict__', '_asn1_obj', 'backslashreplace', 'datetime', 'name', 'pretty_time', 's', 'type', 'unused_bits', 'utf-16be', 'utf-8', 'val', 'val_readable', 'value']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\arch\common.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', '/etc/resolv.conf', 'ALLMULTI', 'AUTOMEDIA', 'BROADCAST', 'DEBUG', 'DORMANT', 'DYNAMIC', 'ECHO', 'LOOPBACK', 'LOWER_UP', 'MASTER', 'MULTICAST', 'NOARP', 'NOTRAILERS', 'POINTTOPOINT', 'PORTSEL', 'PROMISC', 'RUNNING', 'SLAVE', 'UP', 'r', 'utf8']

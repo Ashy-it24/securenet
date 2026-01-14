@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\msrpce\raw\ms_wkst.py
+# hypothesis_version: 6.150.0
+
+[100, 101, 102, 502, 1013, 1018, 1046, '1.0', 'Buffer', 'ComputerNames', 'EntryCount', 'L', 'Length', 'Level', 'MaximumLength', 'NameType', 'Reserved', 'ServerName', 'WkstaInfo', 'status', 'wki100_computername', 'wki100_langroup', 'wki100_platform_id', 'wki100_ver_major', 'wki100_ver_minor', 'wki1013_keep_conn', 'wki1018_sess_timeout', 'wki101_computername', 'wki101_langroup', 'wki101_lanroot', 'wki101_platform_id', 'wki101_ver_major', 'wki101_ver_minor', 'wki102_computername', 'wki102_langroup', 'wki102_lanroot', 'wki102_platform_id', 'wki102_ver_major', 'wki102_ver_minor', 'wki502_char_wait', 'wki502_keep_conn', 'wki502_lock_maximum', 'wki502_lock_quota', 'wki502_max_cmds', 'wki502_max_threads', 'wki502_pipe_maximum', 'wki502_sess_timeout', 'wki502_siz_char_buf', 'wki502_use_raw_read', 'wki502_use_raw_write', 'wkssvc']

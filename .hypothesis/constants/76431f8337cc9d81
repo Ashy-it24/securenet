@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\msrpce\raw\ept.py
+# hypothesis_version: 6.150.0
+
+['3.0', 'Data1', 'Data2', 'Data3', 'Data4', 'ITowers', 'Ifid', 'Uuid', 'VersMajor', 'VersMinor', 'annotation', 'entries', 'entry_handle', 'ept', 'inquiry_type', 'map_tower', 'max_ents', 'max_towers', 'num_ents', 'num_towers', 'obj', 'object', 'status', 'tower', 'tower_length', 'tower_octet_string', 'vers_option']

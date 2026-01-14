@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\mitigation\strategies.py
+# hypothesis_version: 6.150.0
+
+['--mac-source', '--sport', '-A', '-D', '-d', '-j', '-m', '-p', '-s', '53', 'DROP', 'INPUT', 'arp', 'iptables', 'mac', 'tcp', 'udp']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\supersocket.py
+# hypothesis_version: 6.150.0
+
+[1e-09, 4096, 33024, '!HH', '(%s) and not (%s)', '-', '-i', '-p', '-s', '-w', '65535', '<%s: %s>', '<%s>', 'any', 'ii', 'ins', 'll', 'not (%s)', 'outs', 'threaded', 'tp_len', 'tp_mac', 'tp_net', 'tp_snaplen', 'tp_status', 'tp_vlan_tci', 'tp_vlan_tpid']

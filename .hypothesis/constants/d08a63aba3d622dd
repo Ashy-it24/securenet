@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\arch\libpcap.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'npcap', b'winpcap', 1000000.0, -2147204496, 100, '%s: %s', '%s: %s\n(%s)', '(%s) and not (%s)', '0.0.0.0', '00:00:00:00:00:00', 'AF_LINK', 'DISCONNECTED', 'I', 'LOOPBACK', 'NA', 'OK', 'RUNNING', 'UP', 'WINDIR', 'WIRELESS', 'XP', '\\System32\\Npcap', '\\wpcap.dll', 'description', 'ether proto %i', 'flags', 'index', 'ips', 'libpcap', 'lvl', 'mac', 'name', 'network_name', 'not (%s)', 'pcap_fd', 'type', 'utf8']

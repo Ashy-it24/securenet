@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\mitigation\cache_manager.py
+# hypothesis_version: 6.150.0
+
+['&&', '-W', '-c', '-d', '-flushcache', '-n', '-s', '-w', '/flushdns', '1', '1000', 'arp', 'darwin', 'dnscache', 'dscacheutil', 'ipconfig', 'linux', 'net', 'original_arp_entries', 'original_dns_entries', 'ping', 'poisoned_arp_entries', 'poisoned_dns_entries', 'restart', 'start', 'stop', 'systemctl', 'systemd-resolved', 'windows']

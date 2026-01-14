@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\tls\crypto\md4.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'\x80', 271733878, 1518500249, 1732584193, 1859775393, 2562383102, 4023233417, 4294967295, '<16I', '<4L', '<Q', 'md4']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\hsrp.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'cisco', 120, 1985, 2029, '192.168.1.1', '224.0.0.2', 'Active', 'Advertise', 'Coup', 'HSRP', 'Hello', 'Initial', 'Learn', 'Listen', 'MD5', 'MD5 authentication', 'Resign', 'Speak', 'Standby', 'algo', 'auth', 'authdigest', 'ff02::66', 'flags', 'group', 'hellotime', 'holdtime', 'keyid', 'len', 'opcode', 'padding', 'priority', 'reserved', 'sourceip', 'state', 'type', 'version', 'virtualIP']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\mitigation\traffic_filter.py
+# hypothesis_version: 6.150.0
+
+['--mac-source', '--sport', '-A', '-j', '-m', '-p', '-s', '53', 'DROP', 'INPUT', 'allowed_packets', 'arp', 'blocked_packets', 'iptables', 'mac', 'tcp', 'total_blocks', 'udp']

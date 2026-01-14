@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\l2tp.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', 1701, '!H', 'L2TP', 'L2TPv2', 'control', 'control+length', 'hdr', 'len', 'length', 'nr', 'ns', 'offset', 'priority', 'res00', 'res01', 'res02', 'res03', 'res06', 'res08', 'res09', 'sequence', 'sequence+control', 'session_id', 'tunnel_id', 'version']

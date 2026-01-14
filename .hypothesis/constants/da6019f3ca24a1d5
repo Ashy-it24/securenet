@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\vrrp.py
+# hypothesis_version: 6.150.0
+
+[100, 112, 255, '0.0.0.0', '::', 'B', 'addrlist', 'adv', 'auth1', 'auth2', 'authtype', 'chksum', 'ipcount', 'priority', 'res', 'type', 'version', 'vrid']

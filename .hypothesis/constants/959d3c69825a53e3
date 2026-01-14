@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\tftp.py
+# hypothesis_version: 6.150.0
+
+[b'BLKSIZE', 512, 10000, 65500, 'ACK', 'ACK %block%', 'Access violation', 'DATA', 'DATA %block%', 'ERROR', 'File already exists', 'File not found', 'No such user', 'Not defined', 'OACK', 'RRQ', 'RRQ %filename%', 'TFTP Ack', 'TFTP Data', 'TFTP Error', 'TFTP Option Ack', 'TFTP Read Request', 'TFTP Write Request', 'TFTP opcode', 'Unknown transfer ID', 'WRQ', 'WRQ %filename%', 'block', 'errorcode', 'errormsg', 'filename', 'iface', 'ignore', 'mode', 'octet', 'oname', 'op', 'options', 'session', 'utf-8', 'value']

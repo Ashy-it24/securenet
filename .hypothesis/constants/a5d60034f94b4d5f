@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\detection\signature_detectors.py
+# hypothesis_version: 6.150.0
+
+[0.85, 0.88, 0.9, '.', 'dst', 'rdata', 'rrname', 'src']

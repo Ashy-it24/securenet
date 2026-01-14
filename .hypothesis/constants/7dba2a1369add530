@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\compat.py
+# hypothesis_version: 6.150.0
+
+[b'\n', '!B', '<Fake typing.%s>', 'DecoratorCallable', 'Literal', 'Protocol', 'Self', 'UserDict', '_UserDict', 'backslashreplace', 'base64_bytes', 'big', 'bytes_base64', 'bytes_encode', 'bytes_hex', 'chb', 'hex_bytes', 'orb', 'plain_str', 'raw']

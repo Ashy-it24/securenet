@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\error.py
+# hypothesis_version: 6.150.0
+
+['CRITICAL', 'DEBUG', 'ERROR', 'INFO', 'WARNING', 'bold+red', 'bold+white+bg_red', 'bold+yellow', 'more ', 'reset', 'scapy', 'scapy.interactive', 'scapy.loading', 'scapy.runtime', 'warning']

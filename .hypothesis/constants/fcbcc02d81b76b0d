@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\msrpce\rpcclient.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'0\x00', b'127.0.0.1\x00', 135, 445, 500, 382312662, ' (with %s)', '! Bind_nak (%s)', '! Failure', '! Failure.', '%uuid%', '0.0.0.0', '<< FAULT', '<< RESPONSE: %s', '>> %s on %s', '>> REQUEST (COM): %s', '>> REQUEST: %s', 'EPM Map failed', 'IP', 'IPC$', 'NCACN_IP_TCP', 'NCACN_NB', 'NCACN_NP', 'NDR 2.0', 'NDR32', 'NDR64', 'PFC_OBJECT_UUID', 'X Connection closed\n', '\\pipe\\', 'auth_verifier', 'epmapper', 'ept', 'host/', 'little', 'objectuuid', 'opnum', 'pfc_flags', 'ssp', 'status', 'transport', 'vt_trailer', '└ Connected from %s']

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\msrpce\rpcserver.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'\\\\PIPE\\\\%s\x00', 135, ' (with %s%s)', '%if_uuid%', '0.0.0.0', '<< %s', '<< REQUEST: %s', '>> RESPONSE: %s', 'IP', 'NCACN_IP_TCP', 'NDR 2.0', 'NDR32', 'NDR64', 'NULL', 'Unimplemented', 'X Exiting.', 'X Server closed.', 'dcerpc_command', 'dcerpc_commands', 'shares', 'verb']

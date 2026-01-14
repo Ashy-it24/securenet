@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\libs\winpcapy.py
+# hypothesis_version: 6.150.0
+
+[256, 1024, ';', 'PATH', 'WINDIR', '\\Packet.dll', '\\System32\\Npcap', '\\wpcap.dll', 'addr', 'addresses', 'broadaddr', 'buffer', 'bv_major', 'bv_minor', 'caplen', 'description', 'dstaddr', 'file://', 'flags', 'len', 'linktype', 'magic', 'maxlen', 'method', 'name', 'netmask', 'next', 'password', 'pcap', 'ps_capt', 'ps_drop', 'ps_ifdrop', 'ps_netdrop', 'ps_recv', 'ps_sent', 'rpcap://', 'sa_data', 'sa_family', 'sa_len', 'sdl_alen', 'sdl_data', 'sdl_family', 'sdl_index', 'sdl_len', 'sdl_nlen', 'sdl_slen', 'sdl_type', 'sigfigs', 'sin6_addr', 'sin6_family', 'sin6_flowinfo', 'sin6_len', 'sin6_port', 'sin6_scope', 'sin_addr', 'sin_family', 'sin_len', 'sin_port', 'sin_zero', 'snaplen', 'thiszone', 'ts', 'tv_sec', 'tv_usec', 'type', 'username', 'value', 'version_major', 'version_minor', 'wpcap.dll']

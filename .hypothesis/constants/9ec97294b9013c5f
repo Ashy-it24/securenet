@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\config\settings.py
+# hypothesis_version: 6.150.0
+
+[0.05, 0.8, 0.9, 0.95, 100, 200, 300, 587, 1000, 65536, 10485760, '.', '10MB', 'INFO', 'alerting', 'arp_rate_threshold', 'backup_count', 'cam_table_threshold', 'capture_buffer_size', 'config.yaml', 'console_alerts', 'console_output', 'default_interface', 'detection', 'email_alerts', 'email_password', 'email_recipients', 'email_smtp_port', 'email_smtp_server', 'email_username', 'eth0', 'lan_security.log', 'log_directory', 'log_file', 'log_level', 'logging', 'logs', 'max_component_errors', 'max_file_size', 'max_log_size', 'max_memory_mb', 'max_monitored_hosts', 'network', 'packet_timeout', 'performance', 'recovery_time_limit', 'simulation_mode', 'system']

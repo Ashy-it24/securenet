@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\llmnr.py
+# hypothesis_version: 6.150.0
+
+[128, 5355, " '%s' is at '%s'", ' [malformed]', " who has '%s'", '!H', '224.0.0.252', 'FF02:0:0:0:0:0:1:3', 'QUERY', 'backslashreplace', 'c', 'dport', 'id', 'llmnrd', 'opcode', 'qr', 'sport', 't', 'tc', 'udp port 5355', 'z']

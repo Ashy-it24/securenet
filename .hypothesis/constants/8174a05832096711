@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\asn1fields.py
+# hypothesis_version: 6.150.0
+
+[1000, "'%s' %s", '+', ', ', '0', '1', '<%s %s>', '<%s%r>', 'ASN1F_PACKET', 'ASN1_Packet', 'ASN1_root', 'ASN1_tag', 'Type[ASN1_Packet]', '[%s]', '[]', '_A', '_I', 'add_underlayer', 'choices', 'context', 'copy', 'dummy', 'dummy_seq_name', 'explicit_tag', 'implicit_tag', 'unexpected remainder', 'wrong bit string']

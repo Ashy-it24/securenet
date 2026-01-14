@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\detection\anomaly_detectors.py
+# hypothesis_version: 6.150.0
+
+[0.7, 0.75, 0.8, 2.0, 3600, 8192, '.', 'dst', 'rdata', 'rrname', 'src', 'ttl']

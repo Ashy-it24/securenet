@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\ir.py
+# hypothesis_version: 6.150.0
+
+[127, 255, 4294967295, 'Address', 'Character_set', 'Command', 'Control', 'Destination_address', 'Device_name', 'Discovery_flags', 'Format_identifier', 'Response', 'Service_hints', 'Slot_number', 'Source_address', 'Type', 'Version', 'final']

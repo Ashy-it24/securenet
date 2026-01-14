@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\tls\crypto\h_mac.py
+# hypothesis_version: 6.150.0
+
+[b'6', b'\\', 'HMAC-%s', 'MD5', 'SHA', '_GenericHMAC', 'hash_alg', 'hmac_len', 'key_len', 'name']

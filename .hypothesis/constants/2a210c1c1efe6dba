@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\utils\logging_setup.py
+# hypothesis_version: 6.150.0
+
+[1024, '%Y-%m-%d %H:%M:%S', '10MB', 'GB', 'INFO', 'KB', 'MB', 'lan_security_system']

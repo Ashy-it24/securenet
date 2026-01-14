@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\recovery\manager.py
+# hypothesis_version: 6.150.0
+
+[0.8, 0.95, 1.0, 255, '(', '()', ')', '-W', '-a', '-c', '-i', '-s', '.', '1', '127.0.0.1', '140.82.112.3', '151.101.1.69', '2', '8.8.8.8', ':', 'aa:bb:cc:dd:ee:01', 'aa:bb:cc:dd:ee:02', 'aa:bb:cc:dd:ee:03', 'aa:bb:cc:dd:ee:ff', 'all', 'arp', 'arp_cache', 'arp_cache_restored', 'arp_mappings', 'arp_table_healthy', 'cam_table', 'cam_table_restored', 'default', 'dns_cache', 'dns_cache_healthy', 'dns_cache_restored', 'dns_mappings', 'error', 'flush', 'flush-dns', 'gateway_accessible', 'github.com', 'google.com', 'hosts', 'ip', 'localhost', 'neigh', 'network_connectivity', 'nscd', 'overall_healthy', 'ping', 'port_mappings', 'route', 'show', 'stackoverflow.com', 'systemctl', 'via']

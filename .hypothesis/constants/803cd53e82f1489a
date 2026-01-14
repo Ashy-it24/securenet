@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\libs\extcap.py
+# hypothesis_version: 6.150.0
+
+[100, '*', '-', '--capture', '--extcap-config', '--extcap-interface', '--extcap-interfaces', '--fifo', '.', '.*(\\d+)', 'Address', 'Index', 'Name', '^[^.]+(?:\\.sh)?$', '_', 'arg', 'call', 'cmdprog', 'default', 'description', 'display', 'false', 'iface', 'index', 'interface', 'name', 'network_name', 'number', 'required', 'true', 'value', '{%s=([^}]*)}']

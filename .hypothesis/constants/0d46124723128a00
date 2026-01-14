@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\config\settings.py
+# hypothesis_version: 6.150.0
+
+[0.05, 0.8, 0.9, 0.95, 100, 200, 300, 1000, 65536, '.', '10MB', 'INFO', 'arp_rate_threshold', 'backup_count', 'cam_table_threshold', 'capture_buffer_size', 'config.yaml', 'console_output', 'default_interface', 'detection', 'eth0', 'lan_security.log', 'log_file', 'log_level', 'logging', 'max_log_size', 'max_monitored_hosts', 'network', 'packet_timeout', 'performance', 'recovery_time_limit']

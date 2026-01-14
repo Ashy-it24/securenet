@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\detection\engine.py
+# hypothesis_version: 6.150.0
+
+[0.0, 1.0, -500, 1000, 1024, 10000, 'PacketCapture', 'PerformanceMonitor', 'alerts_generated', 'alerts_per_second', 'cpu_usage_percent', 'detection_accuracy', 'detection_latencies', 'false_positive_rate', 'last_packet_time', 'memory_usage_mb', 'packets_per_second', 'packets_processed', 'processing_errors', 'processing_times_ms', 'queue_overflows', 'queue_size', 'runtime_seconds', 'start_time']

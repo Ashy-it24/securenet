@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\interfaces.py
+# hypothesis_version: 6.150.0
+
+[-1000, '00:00:00:00:00:00', '1', '127.0.0.1', '::', '<%s %s [%s]>', 'IPv4', 'IPv6', 'Index', 'MAC', 'Name', 'Source', 'Unknown', 'description', 'dummy', 'fake', 'flags', 'guid', 'index', 'ip', 'ips', 'ipv4_metric', 'ipv6_metric', 'mac', 'name', 'nameservers', 'network_name', 'resolve_mac', 'type', '{%s}']

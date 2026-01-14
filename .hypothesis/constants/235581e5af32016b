@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\layers\tls\cert.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'\n', b'\r', b'-----', b'-----\n', b'-----BEGIN', b'-----END', 24.0, 512, 1024, 2048, 3600, 65537, '\n-----END %s-----\n', '  - %s', '%04i', '%b %d %H:%M:%S %Y %Z', '%m/%d/%y', '%s [Self Signed]\n', '%x', '%y%m%d%H%M%S', '-----BEGIN %s-----\n', '.pem', '/', '2.5.29.14', 'Attributes:', 'CERTIFICATE', 'CMC', 'DER', 'EC PRIVATE KEY', 'Invalid CSR format !', 'Issuer: ', 'PEM', 'PKCS#10', 'PRIVATE KEY', 'PUBLIC KEY', 'RSA PRIVATE KEY', 'RSA PUBLIC KEY', 'Serial: %s', 'Subject: ', 'UNKNOWN', 'Unable to import CRL', 'Unable to import CSR', 'Validity: %s to %s', 'Version: %d', 'X509 CRL', 'Z', 'basicConstraints', 'cRLNumber', 'contentType', 'extKeyUsage', 'frmt', 'id-cct-PKIData', 'id-signedData', 'keyUsage', 'lastUpdate: %s', 'messageDigest', 'nextUpdate: %s', 'original', 'pkcs', 'rb', 'rootCAs', 'sha256', 'sigAlg: ', 'tuple', 'wb']

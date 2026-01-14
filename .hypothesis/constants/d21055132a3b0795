@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\core\interfaces.py
+# hypothesis_version: 6.150.0
+
+[0.05, 0.9, 100, 300, 'anomaly_based', 'arp_spoofing', 'dns_spoofing', 'hybrid', 'mac_flooding', 'signature_based']

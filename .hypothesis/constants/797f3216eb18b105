@@ -1,0 +1,4 @@
+# file: C:\Users\santh\projects\securenet\lan_security_system\validation\dataset_processor.py
+# hypothesis_version: 6.150.0
+
+[0.3, 0.5, 0.8, 100, 443, 1000, 1024, 2048, '*.csv', '00:11:22:33:44:55', '192.168.1.1', '192.168.1.100', '8.8.8.8', '93.184.216.34', 'ARP', 'BENIGN', 'CIC-IDS-2017', 'ICMP', 'Label', 'TCP', 'UDP', 'UNSW-NB15', 'aa:bb:cc:dd:ee:ff', 'arp_spoofing', 'attack_cat', 'avg_interval', 'avg_packet_size', 'data', 'de:ad:be:ef:ca:fe', 'dns_spoofing', 'duration', 'facebook.com', 'ff:ff:ff:ff:ff:ff', 'google.com', 'mac_flooding', 'malicious', 'max_packet_size', 'min_packet_size', 'normal', 'std_packet_size', 'time', 'twitter.com']

@@ -1,0 +1,1144 @@
+2026-01-12 22:23:11,102 - __main__ - INFO - Starting LAN Security System backend...
+2026-01-12 22:23:11,109 - lan_security_system.core.system_manager - INFO - Configuration loaded from config.yaml
+2026-01-12 22:23:11,109 - lan_security_system.core.system_manager - INFO - Initializing LAN Security System...
+2026-01-12 22:23:11,110 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:23:11,110 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:23:11,110 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:23:11,111 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:23:11,112 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:23:11,112 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:23:11,113 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:23:11,114 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:23:11,115 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:23:11,115 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:23:11,116 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:23:11,118 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:23:11,119 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:23:11,120 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:23:11,121 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:23:11,122 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:23:11,123 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:23:11,123 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:23:11,133 - __main__ - INFO - LAN Security System backend started successfully
+2026-01-12 22:23:11,134 - __main__ - INFO - Starting WebSocket server on port 8765...
+2026-01-12 22:23:11,135 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:23:11,136 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:23:11,137 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:23:11,138 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:23:11,156 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:23:11,158 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:23:11,171 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:23:11,173 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:23:11,174 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:23:11,176 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:23:11,178 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:23:11,182 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:23:11,183 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:23:11,184 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:23:11,184 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:23:11,187 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:23:11,188 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:23:11,189 - lan_security_system.api.websocket_server - ERROR - Failed to initialize system components: Can't instantiate abstract class AttackSimulator without an implementation for abstract methods 'execute_arp_spoofing', 'execute_dns_spoofing', 'execute_mac_flooding', 'get_supported_attacks', 'log_attack_initiation'
+2026-01-12 22:23:11,190 - __main__ - ERROR - Failed to start WebSocket server: Can't instantiate abstract class AttackSimulator without an implementation for abstract methods 'execute_arp_spoofing', 'execute_dns_spoofing', 'execute_mac_flooding', 'get_supported_attacks', 'log_attack_initiation'
+2026-01-12 22:23:11,190 - __main__ - INFO - Shutting down services...
+2026-01-12 22:23:11,190 - lan_security_system.core.system_manager - INFO - Shutting down LAN Security System...
+2026-01-12 22:23:11,191 - lan_security_system.core.system_orchestrator - INFO - Initiating system shutdown...
+2026-01-12 22:23:11,191 - lan_security_system.core.system_orchestrator - INFO - Stopped network monitoring
+2026-01-12 22:23:12,123 - lan_security_system.core.system_orchestrator - INFO - Stopped health monitoring
+2026-01-12 22:23:14,124 - lan_security_system.core.system_orchestrator - INFO - System shutdown completed
+2026-01-12 22:23:14,127 - lan_security_system.core.system_manager - INFO - System shutdown completed successfully
+2026-01-12 22:23:14,129 - __main__ - INFO - All services stopped
+2026-01-12 22:24:15,213 - __main__ - INFO - Starting LAN Security System backend...
+2026-01-12 22:24:15,222 - lan_security_system.core.system_manager - INFO - Configuration loaded from config.yaml
+2026-01-12 22:24:15,223 - lan_security_system.core.system_manager - INFO - Initializing LAN Security System...
+2026-01-12 22:24:15,224 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:24:15,225 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:24:15,225 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:24:15,225 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:24:15,226 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:24:15,226 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:24:15,227 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:24:15,227 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:24:15,228 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:24:15,229 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:24:15,230 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:24:15,232 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:24:15,234 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:24:15,242 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:24:15,245 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:24:15,258 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:24:15,259 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:24:15,260 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:24:15,261 - __main__ - INFO - LAN Security System backend started successfully
+2026-01-12 22:24:15,261 - __main__ - INFO - Starting WebSocket server on port 8765...
+2026-01-12 22:24:15,262 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:24:15,262 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:24:15,263 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:24:15,267 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:24:15,274 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:24:15,275 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:24:15,276 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:24:15,277 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:24:15,277 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:24:15,278 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:24:15,278 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:24:15,280 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:24:15,280 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:24:15,281 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:24:15,291 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:24:15,293 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:24:15,294 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:24:15,294 - lan_security_system.api.websocket_server - INFO - WebSocket server system components initialized
+2026-01-12 22:24:15,301 - lan_security_system.api.websocket_server - INFO - Starting WebSocket server on localhost:8765
+2026-01-12 22:24:15,366 - websockets.server - INFO - server listening on 127.0.0.1:8765
+2026-01-12 22:24:15,369 - websockets.server - INFO - server listening on [::1]:8765
+2026-01-12 22:24:15,374 - lan_security_system.api.websocket_server - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:24:17,297 - __main__ - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:24:17,298 - __main__ - INFO - ============================================================
+2026-01-12 22:24:17,439 - __main__ - INFO - ============================================================
+2026-01-12 22:24:17,452 - __main__ - INFO - ============================================================
+2026-01-12 22:24:17,453 - __main__ - INFO - To start the frontend dashboard:
+2026-01-12 22:24:17,453 - __main__ - INFO -   cd frontend
+2026-01-12 22:24:17,453 - __main__ - INFO -   npm install
+2026-01-12 22:24:17,453 - __main__ - INFO -   npm start
+2026-01-12 22:24:17,454 - __main__ - INFO - ============================================================
+2026-01-12 22:24:17,454 - __main__ - INFO - Press Ctrl+C to stop all services
+2026-01-12 22:26:39,287 - websockets.server - INFO - connection open
+2026-01-12 22:26:39,289 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:26:39,346 - websockets.server - INFO - connection open
+2026-01-12 22:26:39,347 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:27:00,396 - websockets.server - INFO - connection open
+2026-01-12 22:27:00,398 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:27:23,177 - websockets.server - INFO - connection open
+2026-01-12 22:27:23,185 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:27:30,151 - websockets.server - INFO - connection open
+2026-01-12 22:27:30,249 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:27:48,872 - websockets.server - INFO - connection open
+2026-01-12 22:27:48,873 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:28:13,880 - websockets.server - INFO - connection open
+2026-01-12 22:28:13,889 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:28:39,884 - websockets.server - INFO - connection open
+2026-01-12 22:28:39,885 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:05,891 - websockets.server - INFO - connection open
+2026-01-12 22:29:05,893 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:10,910 - websockets.server - INFO - connection open
+2026-01-12 22:29:10,911 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:10,930 - websockets.server - INFO - connection open
+2026-01-12 22:29:10,931 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:14,962 - websockets.server - INFO - connection open
+2026-01-12 22:29:14,963 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:14,982 - websockets.server - INFO - connection open
+2026-01-12 22:29:14,986 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:18,923 - websockets.server - INFO - connection open
+2026-01-12 22:29:18,924 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:18,937 - websockets.server - INFO - connection open
+2026-01-12 22:29:18,938 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:22,896 - websockets.server - INFO - connection open
+2026-01-12 22:29:22,898 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:22,912 - websockets.server - INFO - connection open
+2026-01-12 22:29:22,913 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:22,971 - websockets.server - INFO - connection open
+2026-01-12 22:29:22,973 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:26,930 - websockets.server - INFO - connection open
+2026-01-12 22:29:26,931 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:26,946 - websockets.server - INFO - connection open
+2026-01-12 22:29:26,947 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:26,969 - websockets.server - INFO - connection open
+2026-01-12 22:29:26,972 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:30,885 - websockets.server - INFO - connection open
+2026-01-12 22:29:30,886 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:30,904 - websockets.server - INFO - connection open
+2026-01-12 22:29:30,904 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:30,924 - websockets.server - INFO - connection open
+2026-01-12 22:29:30,925 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:34,925 - websockets.server - INFO - connection open
+2026-01-12 22:29:34,926 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:34,942 - websockets.server - INFO - connection open
+2026-01-12 22:29:34,943 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:34,969 - websockets.server - INFO - connection open
+2026-01-12 22:29:34,970 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:38,921 - websockets.server - INFO - connection open
+2026-01-12 22:29:38,923 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:38,946 - websockets.server - INFO - connection open
+2026-01-12 22:29:38,948 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:38,975 - websockets.server - INFO - connection open
+2026-01-12 22:29:38,976 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:42,937 - websockets.server - INFO - connection open
+2026-01-12 22:29:42,939 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:42,958 - websockets.server - INFO - connection open
+2026-01-12 22:29:42,960 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:42,989 - websockets.server - INFO - connection open
+2026-01-12 22:29:42,992 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:44,088 - websockets.server - INFO - connection open
+2026-01-12 22:29:44,089 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:46,883 - websockets.server - INFO - connection open
+2026-01-12 22:29:46,884 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:46,894 - websockets.server - INFO - connection open
+2026-01-12 22:29:46,894 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:46,909 - websockets.server - INFO - connection open
+2026-01-12 22:29:46,910 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:51,113 - websockets.server - INFO - connection open
+2026-01-12 22:29:51,115 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:51,135 - websockets.server - INFO - connection open
+2026-01-12 22:29:51,136 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:51,151 - websockets.server - INFO - connection open
+2026-01-12 22:29:51,152 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:54,898 - websockets.server - INFO - connection open
+2026-01-12 22:29:54,899 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:54,921 - websockets.server - INFO - connection open
+2026-01-12 22:29:54,922 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:54,936 - websockets.server - INFO - connection open
+2026-01-12 22:29:54,937 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:58,883 - websockets.server - INFO - connection open
+2026-01-12 22:29:58,883 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:58,909 - websockets.server - INFO - connection open
+2026-01-12 22:29:58,911 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:29:58,924 - websockets.server - INFO - connection open
+2026-01-12 22:29:58,925 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:03,200 - websockets.server - INFO - connection open
+2026-01-12 22:30:03,201 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:03,214 - websockets.server - INFO - connection open
+2026-01-12 22:30:03,217 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:03,232 - websockets.server - INFO - connection open
+2026-01-12 22:30:03,233 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:06,878 - websockets.server - INFO - connection open
+2026-01-12 22:30:06,880 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:06,908 - websockets.server - INFO - connection open
+2026-01-12 22:30:06,910 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:06,937 - websockets.server - INFO - connection open
+2026-01-12 22:30:06,938 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:11,021 - websockets.server - INFO - connection open
+2026-01-12 22:30:11,022 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:11,046 - websockets.server - INFO - connection open
+2026-01-12 22:30:11,047 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:11,063 - websockets.server - INFO - connection open
+2026-01-12 22:30:11,064 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:14,877 - websockets.server - INFO - connection open
+2026-01-12 22:30:14,878 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:14,905 - websockets.server - INFO - connection open
+2026-01-12 22:30:14,905 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:14,918 - websockets.server - INFO - connection open
+2026-01-12 22:30:14,919 - websockets.server - ERROR - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: WebSocketServer.handle_client_connection() missing 1 required positional argument: 'path'
+2026-01-12 22:30:27,234 - __main__ - INFO - Starting LAN Security System backend...
+2026-01-12 22:30:27,239 - lan_security_system.core.system_manager - INFO - Configuration loaded from config.yaml
+2026-01-12 22:30:27,239 - lan_security_system.core.system_manager - INFO - Initializing LAN Security System...
+2026-01-12 22:30:27,240 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:30:27,240 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:30:27,241 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:30:27,242 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:30:27,243 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:30:27,243 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:30:27,244 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:30:27,244 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:30:27,244 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:30:27,245 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:30:27,245 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:30:27,246 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:30:27,247 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:30:27,247 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:30:27,253 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:30:27,255 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:30:27,256 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:30:27,256 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:30:27,257 - __main__ - INFO - LAN Security System backend started successfully
+2026-01-12 22:30:27,258 - __main__ - INFO - Starting WebSocket server on port 8765...
+2026-01-12 22:30:27,260 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:30:27,263 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:30:27,264 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:30:27,265 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:30:27,266 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:30:27,266 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:30:27,269 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:30:27,269 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:30:27,271 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:30:27,271 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:30:27,272 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:30:27,284 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:30:27,287 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:30:27,287 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:30:27,288 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:30:27,289 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:30:27,290 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:30:27,291 - lan_security_system.api.websocket_server - INFO - WebSocket server system components initialized
+2026-01-12 22:30:27,294 - lan_security_system.api.websocket_server - INFO - Starting WebSocket server on localhost:8765
+2026-01-12 22:30:27,320 - websockets.server - INFO - server listening on [::1]:8765
+2026-01-12 22:30:27,321 - websockets.server - INFO - server listening on 127.0.0.1:8765
+2026-01-12 22:30:27,321 - lan_security_system.api.websocket_server - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:30:27,412 - websockets.server - INFO - connection open
+2026-01-12 22:30:27,413 - lan_security_system.api.websocket_server - INFO - New client connected from ('127.0.0.1', 59184)
+2026-01-12 22:30:27,428 - websockets.server - INFO - connection open
+2026-01-12 22:30:27,429 - lan_security_system.api.websocket_server - INFO - New client connected from ('127.0.0.1', 64780)
+2026-01-12 22:30:29,292 - __main__ - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:30:29,295 - __main__ - INFO - ============================================================
+2026-01-12 22:30:29,305 - __main__ - INFO - ============================================================
+2026-01-12 22:30:29,338 - __main__ - INFO - ============================================================
+2026-01-12 22:30:29,338 - __main__ - INFO - To start the frontend dashboard:
+2026-01-12 22:30:29,339 - __main__ - INFO -   cd frontend
+2026-01-12 22:30:29,339 - __main__ - INFO -   npm install
+2026-01-12 22:30:29,340 - __main__ - INFO -   npm start
+2026-01-12 22:30:29,341 - __main__ - INFO - ============================================================
+2026-01-12 22:30:29,348 - __main__ - INFO - Press Ctrl+C to stop all services
+2026-01-12 22:30:36,814 - websockets.server - INFO - connection open
+2026-01-12 22:30:36,815 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 53914, 0, 0)
+2026-01-12 22:30:36,820 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:30:36.820053
+2026-01-12 22:30:36,824 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:30:36,825 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:30:45,854 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:30:45,859 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223045 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:30:45,860 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:30:45,865 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:30:45,866 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:30:45,866 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:30:45,867 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:30:45,868 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:30:45,869 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:30:45,869 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:30:45,870 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:30:45,870 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation e5108a50-452f-4007-bf27-ed8cd1edb8b6
+2026-01-12 22:30:45,873 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_94224239)
+2026-01-12 22:30:45,874 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:30:45,874 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:30:45,875 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:30:45,875 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_94224239)
+2026-01-12 22:31:44,703 - __main__ - INFO - Starting LAN Security System backend...
+2026-01-12 22:31:44,707 - lan_security_system.core.system_manager - INFO - Configuration loaded from config.yaml
+2026-01-12 22:31:44,708 - lan_security_system.core.system_manager - INFO - Initializing LAN Security System...
+2026-01-12 22:31:44,709 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:31:44,709 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:31:44,709 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:31:44,710 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:31:44,712 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:31:44,712 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:31:44,713 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:31:44,713 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:31:44,714 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:31:44,714 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:31:44,715 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:31:44,717 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:31:44,718 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:31:44,719 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:31:44,719 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:31:44,721 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:31:44,721 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:31:44,722 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:31:44,723 - __main__ - INFO - LAN Security System backend started successfully
+2026-01-12 22:31:44,723 - __main__ - INFO - Starting WebSocket server on port 8765...
+2026-01-12 22:31:44,723 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:31:44,724 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:31:44,724 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:31:44,731 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:31:44,733 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:31:44,733 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:31:44,734 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:31:44,735 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:31:44,735 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:31:44,736 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:31:44,737 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:31:44,738 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:31:44,742 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:31:44,753 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:31:44,755 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:31:44,757 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:31:44,758 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:31:44,759 - lan_security_system.api.websocket_server - INFO - WebSocket server system components initialized
+2026-01-12 22:31:44,767 - lan_security_system.api.websocket_server - INFO - Starting WebSocket server on localhost:8765
+2026-01-12 22:31:44,793 - websockets.server - INFO - server listening on [::1]:8765
+2026-01-12 22:31:44,796 - websockets.server - INFO - server listening on 127.0.0.1:8765
+2026-01-12 22:31:44,798 - lan_security_system.api.websocket_server - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:31:44,915 - websockets.server - INFO - connection open
+2026-01-12 22:31:44,916 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 57338, 0, 0)
+2026-01-12 22:31:46,764 - __main__ - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:31:46,765 - __main__ - INFO - ============================================================
+2026-01-12 22:31:46,774 - __main__ - INFO - ============================================================
+2026-01-12 22:31:46,809 - __main__ - INFO - ============================================================
+2026-01-12 22:31:46,810 - __main__ - INFO - To start the frontend dashboard:
+2026-01-12 22:31:46,811 - __main__ - INFO -   cd frontend
+2026-01-12 22:31:46,812 - __main__ - INFO -   npm install
+2026-01-12 22:31:46,817 - __main__ - INFO -   npm start
+2026-01-12 22:31:46,819 - __main__ - INFO - ============================================================
+2026-01-12 22:31:46,820 - __main__ - INFO - Press Ctrl+C to stop all services
+2026-01-12 22:31:46,884 - websockets.server - INFO - connection open
+2026-01-12 22:31:46,886 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 55695, 0, 0)
+2026-01-12 22:31:53,135 - websockets.server - INFO - connection open
+2026-01-12 22:31:53,138 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 55702, 0, 0)
+2026-01-12 22:31:53,144 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:31:53.143919
+2026-01-12 22:31:53,145 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:31:53,145 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:32:02,172 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:32:02,175 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223202 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:32:02,177 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:32:02,177 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:32:02,181 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:32:02,182 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:32:02,183 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:32:02,184 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:32:02,184 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:32:02,185 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:32:02,185 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:32:02,186 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 41f8e27f-0224-41cf-b735-ce50f957a7ea
+2026-01-12 22:32:02,188 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_8cc134ac)
+2026-01-12 22:32:02,188 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:32:02,189 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:32:02,189 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:32:02,190 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_8cc134ac)
+2026-01-12 22:32:02,192 - lan_security_system.api.websocket_server - ERROR - Error sending message to client: Object of type SecurityAlert is not JSON serializable
+2026-01-12 22:32:02,193 - lan_security_system.api.websocket_server - ERROR - Error sending message to client: Object of type SecurityAlert is not JSON serializable
+2026-01-12 22:32:02,193 - lan_security_system.api.websocket_server - ERROR - Error sending message to client: Object of type SecurityAlert is not JSON serializable
+2026-01-12 22:32:05,501 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:32:10,177 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:32:10,984 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:32:14,701 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:32:14.701507
+2026-01-12 22:32:14,718 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:32:14,720 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:32:25,493 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:32:25,507 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223225 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:32:25,846 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:32:25,847 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:32:25,848 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:32:25,848 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:32:25,849 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:32:25,850 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:32:25,850 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:32:25,851 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:32:25,852 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:32:25,852 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation c2fcaca7-3472-47ee-bf03-d7b14c97e49d
+2026-01-12 22:32:25,854 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_ae01c898)
+2026-01-12 22:32:25,855 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:32:25,856 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:32:25,856 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:32:25,857 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_ae01c898)
+2026-01-12 22:32:25,860 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:32:25.859998
+2026-01-12 22:32:25,860 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:32:25,861 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:32:35,992 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:32:36,136 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223236 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:32:36,139 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:32:36,139 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:32:36,140 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:32:36,141 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:32:36,141 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:32:36,142 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:32:36,142 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:32:36,143 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:32:36,143 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:32:36,144 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 77499e92-feed-4976-b5aa-7a13d52142ad
+2026-01-12 22:32:36,146 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_fb591478)
+2026-01-12 22:32:36,146 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:32:36,147 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:32:36,148 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:32:36,148 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_fb591478)
+2026-01-12 22:32:36,151 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:32:36.151195
+2026-01-12 22:32:36,151 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:32:36,152 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:32:46,915 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:32:46,919 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223246 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:32:46,921 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:32:46,922 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:32:46,923 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:32:46,924 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:32:46,925 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:32:46,926 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:32:46,928 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:32:46,931 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:32:46,934 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:32:46,935 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 1f339290-a77a-4c4f-bad8-e70519ad50f6
+2026-01-12 22:32:46,937 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_22a4a262)
+2026-01-12 22:32:46,938 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:32:46,939 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:32:46,940 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:32:46,941 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_22a4a262)
+2026-01-12 22:32:47,394 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:33:50,743 - __main__ - INFO - Starting LAN Security System backend...
+2026-01-12 22:33:50,750 - lan_security_system.core.system_manager - INFO - Configuration loaded from config.yaml
+2026-01-12 22:33:50,753 - lan_security_system.core.system_manager - INFO - Initializing LAN Security System...
+2026-01-12 22:33:50,753 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:33:50,754 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:33:50,755 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:33:50,756 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:33:50,756 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:33:50,756 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:33:50,757 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:33:50,757 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:33:50,758 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:33:50,758 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:33:50,758 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:33:50,760 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:33:50,760 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:33:50,760 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:33:50,761 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:33:50,762 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:33:50,763 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:33:50,763 - lan_security_system.core.system_manager - INFO - System initialization completed successfully
+2026-01-12 22:33:50,764 - __main__ - INFO - LAN Security System backend started successfully
+2026-01-12 22:33:50,764 - __main__ - INFO - Starting WebSocket server on port 8765...
+2026-01-12 22:33:50,765 - lan_security_system.core.system_orchestrator - INFO - Initializing LAN Security System...
+2026-01-12 22:33:50,765 - lan_security_system.detection.engine - INFO - Registered detector: ARPSpoofingDetector
+2026-01-12 22:33:50,765 - lan_security_system.detection.engine - INFO - Registered detector: MACFloodingDetector
+2026-01-12 22:33:50,766 - lan_security_system.detection.engine - INFO - Registered detector: DNSSpoofingDetector
+2026-01-12 22:33:50,766 - lan_security_system.detection.engine - INFO - Registered detector: ARPRateAnomalyDetector
+2026-01-12 22:33:50,766 - lan_security_system.detection.engine - INFO - Registered detector: CAMTableOverflowDetector
+2026-01-12 22:33:50,767 - lan_security_system.detection.engine - INFO - Registered detector: DNSAnomalyDetector
+2026-01-12 22:33:50,767 - lan_security_system.detection.engine - INFO - Initialized 6 detectors
+2026-01-12 22:33:50,767 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for arp_spoofing
+2026-01-12 22:33:50,768 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for mac_flooding
+2026-01-12 22:33:50,768 - lan_security_system.mitigation.controller - INFO - Registered mitigation strategy for dns_spoofing
+2026-01-12 22:33:50,770 - lan_security_system.core.system_integration - INFO - All system components initialized successfully
+2026-01-12 22:33:50,770 - lan_security_system.detection.engine - INFO - Alert callback registered
+2026-01-12 22:33:50,771 - lan_security_system.core.system_integration - INFO - Component wiring completed successfully
+2026-01-12 22:33:50,771 - lan_security_system.core.system_integration - INFO - Component connection validation: {'detection_engine': True, 'mitigation_controller': True, 'recovery_manager': True, 'event_logger': True, 'alerting_system': True, 'security_alert_handlers': True, 'mitigation_complete_handlers': True, 'recovery_complete_handlers': True, 'overall_valid': True}
+2026-01-12 22:33:50,772 - lan_security_system.core.system_orchestrator - INFO - Started health monitoring
+2026-01-12 22:33:50,772 - lan_security_system.core.system_orchestrator - INFO - LAN Security System initialized successfully
+2026-01-12 22:33:50,773 - lan_security_system.api.websocket_server - INFO - WebSocket server system components initialized
+2026-01-12 22:33:50,775 - lan_security_system.api.websocket_server - INFO - Starting WebSocket server on localhost:8765
+2026-01-12 22:33:50,795 - websockets.server - INFO - server listening on [::1]:8765
+2026-01-12 22:33:50,796 - websockets.server - INFO - server listening on 127.0.0.1:8765
+2026-01-12 22:33:50,796 - lan_security_system.api.websocket_server - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:33:52,774 - __main__ - INFO - WebSocket server started successfully on ws://localhost:8765
+2026-01-12 22:33:52,775 - __main__ - INFO - ============================================================
+2026-01-12 22:33:52,782 - __main__ - INFO - ============================================================
+2026-01-12 22:33:52,842 - __main__ - INFO - ============================================================
+2026-01-12 22:33:52,843 - __main__ - INFO - To start the frontend dashboard:
+2026-01-12 22:33:52,843 - __main__ - INFO -   cd frontend
+2026-01-12 22:33:52,843 - __main__ - INFO -   npm install
+2026-01-12 22:33:52,844 - __main__ - INFO -   npm start
+2026-01-12 22:33:52,844 - __main__ - INFO - ============================================================
+2026-01-12 22:33:52,845 - __main__ - INFO - Press Ctrl+C to stop all services
+2026-01-12 22:34:03,420 - websockets.server - INFO - connection open
+2026-01-12 22:34:03,839 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 56606, 0, 0)
+2026-01-12 22:34:03,868 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:34:03.868569
+2026-01-12 22:34:03,871 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:34:03,872 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:34:13,262 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:34:13,266 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223413 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:34:13,267 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:34:13,268 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:34:13,270 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:34:13,271 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:34:13,274 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:34:13,276 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:34:13,278 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:34:13,280 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:34:13,281 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:34:13,282 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 908c3dca-0a61-4fbc-b84a-e3fe2107b6b4
+2026-01-12 22:34:13,285 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_6a31951b)
+2026-01-12 22:34:13,286 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:34:13,287 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:34:13,288 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:34:13,292 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_6a31951b)
+2026-01-12 22:34:47,549 - websockets.server - INFO - connection open
+2026-01-12 22:34:47,551 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 49884, 0, 0)
+2026-01-12 22:34:47,567 - websockets.server - INFO - connection open
+2026-01-12 22:34:47,571 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 57235, 0, 0)
+2026-01-12 22:35:03,074 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:35:06,396 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:35:11,215 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:35:11.215046
+2026-01-12 22:35:11,216 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:35:11,217 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:35:11,342 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:35:11,344 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:35:16,040 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:35:16.040663
+2026-01-12 22:35:16,045 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:35:16,046 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:35:16,170 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:35:16,171 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:37:31,418 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface Wi-Fi not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:37:49,550 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:37:49.550744
+2026-01-12 22:37:49,552 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:37:49,553 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:37:58,595 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:37:58,597 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223758 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:37:58,598 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:37:58,599 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:37:58,599 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:37:58,600 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:37:58,601 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:37:58,602 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:37:58,602 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:37:58,603 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:37:58,604 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:37:58,605 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 66e99a40-1f5d-4d2e-9adc-6f5cdc7539bb
+2026-01-12 22:37:58,608 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_79832a51)
+2026-01-12 22:37:58,609 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:37:58,610 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:37:58,610 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:37:58,611 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_79832a51)
+2026-01-12 22:38:01,146 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface Wi-Fi not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:38:03,939 - websockets.server - INFO - connection open
+2026-01-12 22:38:03,940 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 52175, 0, 0)
+2026-01-12 22:38:03,969 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:38:03.969428
+2026-01-12 22:38:03,970 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:38:03,971 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:38:13,008 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:38:13,011 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223813 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:38:13,012 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:38:13,013 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:38:13,013 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:38:13,014 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:38:13,014 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:38:13,015 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:38:13,016 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:38:13,016 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:38:13,017 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:38:13,017 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation a2c4a841-5cf9-4d6f-9bda-ebbf64ee80d0
+2026-01-12 22:38:13,023 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_f14a6e93)
+2026-01-12 22:38:13,025 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:38:13,026 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:38:13,027 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:38:13,027 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_f14a6e93)
+2026-01-12 22:38:14,000 - websockets.server - INFO - connection open
+2026-01-12 22:38:14,002 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 53326, 0, 0)
+2026-01-12 22:38:14,023 - websockets.server - INFO - connection open
+2026-01-12 22:38:14,025 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 60844, 0, 0)
+2026-01-12 22:38:26,261 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:38:26,263 - lan_security_system.core.system_orchestrator - ERROR - Component detection_engine has exceeded error threshold
+2026-01-12 22:38:26,265 - lan_security_system.core.system_orchestrator - INFO - Attempting to restart component: detection_engine
+2026-01-12 22:38:26,266 - lan_security_system.core.system_orchestrator - INFO - Component detection_engine restarted successfully
+2026-01-12 22:38:31,695 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface eth0 not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:38:40,309 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:38:40.309665
+2026-01-12 22:38:40,311 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:38:40,311 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:38:49,385 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:38:49,391 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223849 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:38:49,393 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:38:49,395 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:38:49,397 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:38:49,399 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:38:49,400 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:38:49,400 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:38:49,402 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:38:49,404 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:38:49,405 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:38:49,407 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 0d3c3812-1cb0-47ff-aa37-430f981ce275
+2026-01-12 22:38:49,414 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_d968c89a)
+2026-01-12 22:38:49,415 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:38:49,416 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:38:49,417 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:38:49,418 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_d968c89a)
+2026-01-12 22:38:49,429 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:38:49.429250
+2026-01-12 22:38:49,432 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:38:49,433 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:38:58,484 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:38:58,489 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223858 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:38:58,490 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:38:58,491 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:38:58,492 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:38:58,492 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:38:58,493 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:38:58,494 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:38:58,494 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:38:58,495 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:38:58,496 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:38:58,496 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation ca9ba51f-5919-4bc9-92f2-09b1efedca37
+2026-01-12 22:38:58,499 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_ea251c48)
+2026-01-12 22:38:58,499 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:38:58,500 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:38:58,500 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:38:58,501 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_ea251c48)
+2026-01-12 22:38:58,505 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:38:58.505261
+2026-01-12 22:38:58,508 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:38:58,511 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:39:07,550 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:39:07,552 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223907 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:39:07,554 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:39:07,555 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:39:07,556 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:39:07,558 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:39:07,560 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:39:07,561 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:39:07,568 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:39:07,571 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:39:07,571 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:39:07,572 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 99e3fb95-07ca-404b-9ca8-fa8e40b4fd1d
+2026-01-12 22:39:07,574 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_4120cb08)
+2026-01-12 22:39:07,575 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:39:07,576 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:39:07,577 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:39:07,578 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_4120cb08)
+2026-01-12 22:39:07,580 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: arp_spoofing at 2026-01-12 22:39:07.580863
+2026-01-12 22:39:07,583 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting ARP spoofing attack: 192.168.1.100 -> 192.168.1.1
+2026-01-12 22:39:07,585 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, attacker MAC: 00:00:00:00:00:00
+2026-01-12 22:39:16,620 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - ARP spoofing attack completed: 10 packets sent
+2026-01-12 22:39:16,626 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: ARP_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_arp_spoofing_20260112_223916 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:39:16,632 - lan_security_system.mitigation.controller - INFO - Executing mitigation for arp_spoofing attack from 192.168.1.100
+2026-01-12 22:39:16,633 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -j DROP
+2026-01-12 22:39:16,635 - lan_security_system.mitigation.strategies - INFO - Executing ARP command: arp -d 192.168.1.1
+2026-01-12 22:39:16,637 - lan_security_system.mitigation.cache_manager - INFO - Executing ARP delete command: arp -d 192.168.1.1
+2026-01-12 22:39:16,638 - lan_security_system.mitigation.cache_manager - INFO - Successfully reset 1/1 ARP entries
+2026-01-12 22:39:16,640 - lan_security_system.mitigation.traffic_filter - INFO - Applying ARP blocking rule: iptables -A INPUT -m mac --mac-source aa:bb:cc:dd:ee:01 -p arp -j DROP
+2026-01-12 22:39:16,641 - lan_security_system.mitigation.traffic_filter - INFO - Applying IP blocking rule: iptables -A INPUT -s 192.168.1.100 -j DROP
+2026-01-12 22:39:16,642 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for arp_spoofing
+2026-01-12 22:39:16,644 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:39:16,645 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation d1a10fc8-e31a-4b3d-a19d-2cfab26c76da
+2026-01-12 22:39:16,646 - lan_security_system.recovery.manager - INFO - Initiating recovery for arp_spoofing (ID: recovery_9fff87dc)
+2026-01-12 22:39:16,648 - lan_security_system.recovery.manager - INFO - Starting ARP cache recovery
+2026-01-12 22:39:16,648 - lan_security_system.recovery.manager - INFO - Restored 0/0 ARP entries
+2026-01-12 22:39:16,649 - lan_security_system.recovery.manager - INFO - ARP restoration verification: 0/0 entries verified (0.0%)
+2026-01-12 22:39:16,650 - lan_security_system.recovery.manager - ERROR - Recovery failed (ID: recovery_9fff87dc)
+2026-01-12 22:39:16,653 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:39:16.653126
+2026-01-12 22:39:16,654 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:39:16,655 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:39:16,722 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:39:16,724 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:39:50,072 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:39:50.072661
+2026-01-12 22:39:50,074 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:39:50,075 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:39:50,574 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:39:50,580 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_223950 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:39:50,608 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:39:50,619 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:39:50,622 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:39:50,628 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:39:50,632 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:39:50,633 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:39:50,634 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:39:50,634 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:39:50,635 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:39:50,636 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation d4bd362c-b446-4ccb-a118-1c79231e861c
+2026-01-12 22:39:50,637 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_4d28cc20)
+2026-01-12 22:39:50,639 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:39:50,640 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:39:50,641 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:39:50,641 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_4d28cc20)
+2026-01-12 22:40:02,040 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:40:02.040546
+2026-01-12 22:40:02,042 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:40:02,043 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:40:02,463 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:40:02,466 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_224002 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:40:02,468 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:40:02,470 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:40:02,482 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:40:02,485 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:40:02,486 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:40:02,487 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:40:02,488 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:40:02,495 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:40:02,496 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:40:02,497 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 52241fe8-07c0-4fad-8c52-254fa3b86899
+2026-01-12 22:40:02,498 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_60785307)
+2026-01-12 22:40:02,502 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:40:02,503 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:40:02,511 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:40:02,514 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_60785307)
+2026-01-12 22:40:03,506 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:40:03.506207
+2026-01-12 22:40:03,506 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:40:03,508 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:40:03,929 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:40:03,932 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_224003 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:40:03,933 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:40:03,934 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:40:03,934 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:40:03,935 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:40:03,937 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:40:03,937 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:40:03,939 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:40:03,949 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:40:03,951 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:40:03,952 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 054cac35-dab3-4021-acaa-716ce4b946c4
+2026-01-12 22:40:03,954 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_a9700c2b)
+2026-01-12 22:40:03,954 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:40:03,955 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:40:03,956 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:40:03,956 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_a9700c2b)
+2026-01-12 22:40:09,377 - websockets.server - INFO - connection open
+2026-01-12 22:40:09,386 - lan_security_system.api.websocket_server - INFO - New client connected from ('127.0.0.1', 64113)
+2026-01-12 22:40:09,390 - websockets.server - INFO - connection open
+2026-01-12 22:40:09,390 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 59996, 0, 0)
+2026-01-12 22:40:20,179 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:20.179074
+2026-01-12 22:40:20,180 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:20,180 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:20,239 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:20,239 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:21,249 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:21.249194
+2026-01-12 22:40:21,250 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:21,250 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:21,308 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:21,309 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:21,399 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:21.399270
+2026-01-12 22:40:21,400 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:21,401 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:21,466 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:21,468 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:21,554 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:21.554003
+2026-01-12 22:40:21,554 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:21,555 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:21,616 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:21,617 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:21,730 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:21.730716
+2026-01-12 22:40:21,731 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:21,732 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:21,787 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:21,788 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:21,918 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:21.917945
+2026-01-12 22:40:21,918 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:21,919 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:21,983 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:21,983 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:22,137 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:22.137245
+2026-01-12 22:40:22,138 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:22,138 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:22,218 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:22,219 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:40:46,468 - lan_security_system.core.system_orchestrator - ERROR - Failed to start monitoring: Interface Wi-Fi not found. Available: ['\\Device\\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}', '\\Device\\NPF_{424DDB18-4575-4923-A319-7CA901388446}', '\\Device\\NPF_{C04B2C18-D5DC-48E7-A78D-16B913CC6C52}', '\\Device\\NPF_{60565168-E719-42C3-8787-85B6D4F1AB39}', '\\Device\\NPF_{B1F0B608-F6AD-4806-AB3A-1E635D0C93E4}', '\\Device\\NPF_{ECD22590-D112-4FB1-98CB-6DAF1E337EF2}', '\\Device\\NPF_{329EECAB-7455-4935-9B85-AAC0E2AEF9B2}', '\\Device\\NPF_{BE3E7D8B-8ACF-4560-8270-39224DDEF4FD}', '\\Device\\NPF_Loopback', '\\Device\\NPF_{1DA6A2E4-CD27-4720-BCC7-4F36A636658A}']
+2026-01-12 22:40:52,225 - websockets.server - INFO - connection open
+2026-01-12 22:40:52,226 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 62064, 0, 0)
+2026-01-12 22:40:52,251 - websockets.server - INFO - connection open
+2026-01-12 22:40:52,252 - lan_security_system.api.websocket_server - INFO - New client connected from ('127.0.0.1', 61659)
+2026-01-12 22:40:56,502 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: mac_flooding at 2026-01-12 22:40:56.501981
+2026-01-12 22:40:56,503 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting MAC flooding attack on interface: eth0
+2026-01-12 22:40:56,504 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Packet count: 1000, burst mode: False
+2026-01-12 22:40:56,561 - lan_security_system.lan_security_system.simulation.attack_simulator - ERROR - MAC flooding attack failed: Interface 'eth0' not found !
+2026-01-12 22:40:56,562 - lan_security_system.api.websocket_server - ERROR - Error handling attack simulation: Interface 'eth0' not found !
+2026-01-12 22:41:07,436 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:41:07.436835
+2026-01-12 22:41:07,438 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:41:07,439 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:41:07,860 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:41:07,862 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_224107 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:41:07,863 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:41:07,864 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:07,865 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:07,866 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:41:07,868 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:41:07,870 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:07,874 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:07,874 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:41:07,875 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:41:07,875 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 3107f22a-a8d5-41fb-b226-544959069311
+2026-01-12 22:41:07,877 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_6d8c52e1)
+2026-01-12 22:41:07,883 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:41:07,884 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:41:07,885 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:41:07,887 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_6d8c52e1)
+2026-01-12 22:41:07,901 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:41:07.901668
+2026-01-12 22:41:07,908 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:41:07,909 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:41:08,342 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:41:08,344 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_224108 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:41:08,346 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:41:08,347 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:08,347 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:08,350 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:41:08,350 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:41:08,352 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:08,353 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:08,354 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:41:08,355 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:41:08,356 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 82b9b811-8813-41cc-aecc-18ee583f56d0
+2026-01-12 22:41:08,358 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_a74ad823)
+2026-01-12 22:41:08,358 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:41:08,359 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:41:08,359 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:41:08,360 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_a74ad823)
+2026-01-12 22:41:08,362 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Attack initiated: dns_spoofing at 2026-01-12 22:41:08.362090
+2026-01-12 22:41:08,364 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Starting DNS spoofing attack: example.com -> 192.168.1.200
+2026-01-12 22:41:08,365 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - Using interface: \Device\NPF_{77CA5EDD-14F0-455F-B5E2-3983892D1670}, impersonating DNS server: 8.8.8.8
+2026-01-12 22:41:08,792 - lan_security_system.lan_security_system.simulation.attack_simulator - INFO - DNS spoofing attack completed: 5 fake responses sent
+2026-01-12 22:41:08,794 - LAN_Security_Alerts - CRITICAL - ATTACK DETECTED: DNS_SPOOFING | Source: 192.168.1.100 (aa:bb:cc:dd:ee:01) | Target: 192.168.1.1 (aa:bb:cc:dd:ee:ff) | Confidence: 0.95 | Method: signature_based | Alert ID: sim_dns_spoofing_20260112_224108 | Affected Hosts: 1 hosts | Hosts: 192.168.1.100
+2026-01-12 22:41:08,795 - lan_security_system.mitigation.controller - INFO - Executing mitigation for dns_spoofing attack from 192.168.1.100
+2026-01-12 22:41:08,795 - lan_security_system.mitigation.strategies - INFO - Executing iptables command: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:08,801 - lan_security_system.mitigation.strategies - INFO - Executing iptables TCP command: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:08,803 - lan_security_system.mitigation.cache_manager - INFO - Flushing DNS entry for domain: example.com
+2026-01-12 22:41:08,804 - lan_security_system.mitigation.cache_manager - INFO - Successfully flushed 1/1 DNS entries
+2026-01-12 22:41:08,807 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS UDP blocking rule: iptables -A INPUT -s 192.168.1.100 -p udp --sport 53 -j DROP
+2026-01-12 22:41:08,811 - lan_security_system.mitigation.traffic_filter - INFO - Applying DNS TCP blocking rule: iptables -A INPUT -s 192.168.1.100 -p tcp --sport 53 -j DROP
+2026-01-12 22:41:08,815 - lan_security_system.mitigation.traffic_filter - INFO - Successfully blocked attack source 192.168.1.100 (aa:bb:cc:dd:ee:01) for dns_spoofing
+2026-01-12 22:41:08,824 - lan_security_system.mitigation.controller - INFO - Successfully blocked traffic from attack source 192.168.1.100
+2026-01-12 22:41:08,829 - lan_security_system.mitigation.controller - INFO - Successfully executed mitigation 16e81c93-689f-4169-bf72-69d202d0987a
+2026-01-12 22:41:08,842 - lan_security_system.recovery.manager - INFO - Initiating recovery for dns_spoofing (ID: recovery_d2f59003)
+2026-01-12 22:41:08,844 - lan_security_system.recovery.manager - INFO - Starting DNS cache recovery
+2026-01-12 22:41:08,845 - lan_security_system.recovery.manager - INFO - Restored 0/0 DNS entries
+2026-01-12 22:41:08,858 - lan_security_system.recovery.manager - INFO - DNS restoration verification: 0 entries assumed restored
+2026-01-12 22:41:08,859 - lan_security_system.recovery.manager - INFO - Recovery completed successfully (ID: recovery_d2f59003)
+2026-01-12 22:42:07,957 - websockets.server - INFO - connection open
+2026-01-12 22:42:07,958 - lan_security_system.api.websocket_server - INFO - New client connected from ('::1', 54296, 0, 0)
+2026-01-12 22:42:07,975 - websockets.server - INFO - connection open
+2026-01-12 22:42:07,976 - lan_security_system.api.websocket_server - INFO - New client connected from ('127.0.0.1', 54628)

@@ -1,0 +1,4 @@
+# file: C:\Users\santh\AppData\Roaming\Python\Python314\site-packages\scapy\asn1\ber.py
+# hypothesis_version: 6.150.0
+
+[b'\x00', b'.', b'...', b'0', -127, 127, 128, 255, 256, '_K', 'ascii']
